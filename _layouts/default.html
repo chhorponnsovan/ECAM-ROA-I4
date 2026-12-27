@@ -200,5 +200,18 @@
   <div class="page-wrapper">
     {{ content }}
   </div>
+  <script>
+    /* These file types live in Git LFS, and GitHub Pages only serves their
+       text pointers. Send those links to the address that has the real file. */
+    (function () {
+      var base = "{{ site.baseurl | default: '/ECAM-ROA-I4' }}/";
+      var media = "https://media.githubusercontent.com/media/chhorponnsovan/ECAM-ROA-I4/main/";
+      document.querySelectorAll(".page-wrapper a[href]").forEach(function (a) {
+        if (a.host !== location.host || a.pathname.indexOf(base) !== 0) return;
+        if (!/\.(pdf|pptx|ppsx|obj|skp|rar)$/i.test(a.pathname)) return;
+        a.href = media + a.pathname.slice(base.length);
+      });
+    })();
+  </script>
 </body>
 </html>

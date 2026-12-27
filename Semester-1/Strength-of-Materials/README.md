@@ -15,7 +15,7 @@
 
 ## TD
 
-- [Practical Work with Abaqus](<TD/Strength of materials [#8064-7982]_ Practical Work with Abaqus _ ECAM Moodle.html>)
+- [Practical Work with Abaqus](<TD/Strength of materials [%238064-7982]_ Practical Work with Abaqus _ ECAM Moodle.html>)
 - [Q1 Understanding the Context](<TD/Q1 Understanding the Context_ Attempt review _ ECAM Moodle.html>)
 - [Q2 Free Body Diagram](<TD/Q2 Free Body Diagram_ Attempt review _ ECAM Moodle.html>)
 - [Assessment 1: Torsion](<TD/Assessment 1_ Torsion_ Attempt review _ ECAM Moodle.html>)
