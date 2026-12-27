@@ -9,6 +9,9 @@
 .gitattributes linguist-documentation
 
 # Keep generated files and notebooks out of language statistics
-*_files/** linguist-documentation
+**/*_files/** linguist-vendored linguist-documentation
 *ECAM*Moodle.html linguist-documentation
 *.ipynb linguist-documentation
+
+# MATLAB scripts, not Objective-C
+*.m linguist-language=MATLAB linguist-detectable
